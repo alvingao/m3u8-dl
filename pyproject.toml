@@ -1,0 +1,38 @@
+[project]
+name = "m3u8-dl"
+version = "0.1.0"
+description = "A Python tool for downloading HLS (m3u8) playlists and segments"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "httpx>=0.25.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/alvingao/m3u8-dl"
+Repository = "https://github.com/alvingao/m3u8-dl"
+Issues = "https://github.com/alvingao/m3u8-dl/issues"
+
+[project.classifiers]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.scripts]
+m3u8-dl = "m3u8_dl.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.8,<0.10.0"]
+build-backend = "uv_build"
